@@ -1,7 +1,7 @@
 <!-- HEADER BANNER -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,60:0369A1,100:0EA5E9&height=230&section=header&text=Maath%20Mphepo&fontSize=58&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn&desc=Software%20Engineer%20%C2%B7%20Backend%20%26%20API%20Developer%20%C2%B7%20Product%20Builder&descSize=17&descAlignY=58" alt="Maath Mphepo banner" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,60:0369A1,100:0EA5E9&height=230&section=header&text=Maath%20Mphepo&fontSize=58&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn&desc=Software%20Engineer%20%C2%B7%20Backend%20and%20API%20Developer%20%C2%B7%20Product%20Builder&descSize=17&descAlignY=58" alt="Maath Mphepo banner" width="100%"/>
 
 <a href="https://github.com/MMphepo">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&height=40&lines=Building+reliable+software+from+Malawi+%F0%9F%87%B2%F0%9F%87%BC;Backend+%C2%B7+APIs+%C2%B7+Fintech+%C2%B7+Identity;From+requirements+%E2%86%92+architecture+%E2%86%92+production" alt="Typing animation" />
